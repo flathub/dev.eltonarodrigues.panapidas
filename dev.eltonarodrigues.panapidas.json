@@ -20,8 +20,8 @@
                 {
                     "type": "git",
                     "url": "https://codeberg.org/eltonarodrigues/Panapidas.git",
-                    "tag" : "v1.1.0",
-                    "commit": "34b8a5bfd644f8c65f0657f5e57e88ac380f412c"
+                    "tag" : "v1.2.0",
+                    "commit": "b397ce90afb664fa5f422a31748ea45da79a1d86"
                 }
             ]
         }
